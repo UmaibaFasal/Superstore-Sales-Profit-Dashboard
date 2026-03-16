@@ -38,3 +38,4 @@ The Profit & Sales Dashboard provides a clear visual analysis of business perfor
    • Microsoft Excel / CSV Files – Used as the data source for sales and returns data.
 
 6.Screenshots
+  https://github.com/UmaibaFasal/Superstore-Sales-Profit-Dashboard/blob/main/Superstore%20Sales%20%26%20Profit%20.png
